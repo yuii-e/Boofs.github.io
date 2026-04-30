@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOO Official Store</title>
+    
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<style>
+/* ===== PHẦN 1: CSS BAN ĐẦU CỦA BẠN ===== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f5f5;
+    color: #333;
+}
+   /* ===== TOP BAR ===== */
+.top-bar {
+    background: #15161d;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 0;
+    font-size: 13px;
+    border-bottom: 1px solid #333;
+}
+
+.left, .right { display: flex; gap: 20px; }
+.item {
+    text-decoration: none; /* Bỏ gạch chân */
+    color: inherit;        /* Lấy màu chữ giống các phần xung quanh */
+    display: flex;         /* Giúp icon và chữ thẳng hàng nếu cần */
+    align-items: center;
+}
+.item:hover { color: #d10024; }
+  /* ===== HEADER ===== */
+.header-main {
+    background: #15161d;
+    padding: 20px 0;
+    color: white;
+}
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+}
+.logo { 
+    font-size: 35px; 
+    font-weight: bold; 
+    color: white; 
+    text-decoration: none; 
+}
+.logo span { 
+    color: #d10024; 
+}
+
+ .search-box-container {
+     flex: 1; 
+     display: flex; 
+     justify-content: center; 
+     max-width: 500px; 
+     margin: 0 20px; 
+    }
+ 
+.search-box {
+     display: flex; 
+     width: 100%; 
+     background: white; 
+     border-radius: 40px; 
+}
+
+.search-box input {
+    flex: 1;
+    padding: 10px 20px;
+    border: none;
+    font-size: 14px;
+}
+.search-btn {
+    background: #d10024;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    font-weight: bold;
+}
+
+.header-icons { 
+    display: flex; 
+    gap: 25px; 
+}
+.icon-item { 
+    text-align: center; 
+    color: white; 
+    text-decoration: none; 
+}
+.icon-item i {
+     font-size: 20px; 
+     display: block; 
+     margin-bottom: 5px; 
+    }
+.icon-item span { 
+    font-size: 12px; 
+}
+   /* ===== NAVIGATION ===== */
+   
+#navigation { 
+    background: white; 
+    border-bottom: 3px solid #d10024; 
+}
+.main-nav {
+    display: flex; 
+    justify-content: center; 
+    list-style: none;
+    padding: 15px 0; 
+    margin: 0; 
+    gap: 40px;
+}
+.main-nav li a { 
+    text-decoration: none; 
+    color: #333; 
+    font-weight: 700;  
+}
+.main-nav li a:hover {
+    color: #d10024;
+    text-decoration: underline; /* Cách đơn giản nhất để làm nổi bật menu */
+}
+   .main-nav li a:hover, .main-nav .active a { 
+    color: #d10024; 
+}
+   
+    /* ===== SHOP INFO & STATS ===== */
+
+.container-body {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+ .shop-container { 
+    background: white; 
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); 
+    border-radius: 8px; 
+    margin-bottom: 30px; 
+}
+
+.shop-box {
+    display: flex;
+    align-items: center;
+    padding: 25px;
+    border-bottom: 1px solid #eee;
+}
+
+.shop-logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 2px solid #d10024;
+}
+
+.shop-info { 
+    flex: 1; 
+    margin-left: 20px; 
+}
+
+.shop-info h4 { 
+    margin: 0; 
+    font-size: 20px; 
+}
+
+.shop-info p { 
+    margin: 5px 0 0; 
+    color: #28a745; 
+    font-weight: bold; 
+    font-size: 14px; 
+}
+
+.follow-btn {
+    background: #d10024;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.follow-btn:hover { 
+    background: #a0001c;
+ }
+
+.shop-stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 0;
+    text-align: center;
+    background: #ffffff;
+}
+
+.stat-item {
+    flex: 1;
+    font-size: 14px;
+    color: #666;
+    border-right: 1px solid #f0f0f0;
+}
+.stat-item:last-child { 
+    border-right: none; 
+}
+
+.stat-item b {
+    color: #d10024;
+    font-size: 20px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+  /* ===== COLLECTION SECTION ===== */
+    .collection-section { 
+        margin-top: 40px; 
+    }
+    
+ .collection-header h2 {
+     font-size: 24px; 
+     color: #333; 
+     border-left: 5px solid #d10024; 
+     padding-left: 15px; 
+     margin-bottom: 20px; 
+    }
+
+details { 
+    background: white; 
+    border: 1px solid #ddd; 
+    margin-bottom: 20px; 
+    border-radius: 8px; 
+}
+
+summary { 
+    padding: 15px 20px; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    background: #fdfdfd;
+}
+summary:hover { 
+    background: #f9f9f9; 
+}
+
+/* Container chia 3 cột */
+/* Container chia 3 cột */
+.product-container {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+    background-color: #f1f1f1;
+}
+/* Mỗi sản phẩm */
+.product-item {
+    width: 30%;
+    margin: 1.5%;
+    background-color: #fff;
+    padding: 15px;
+    text-align: center;
+    text-decoration: none;
+    color: #333;
+    border: 1px solid #ddd;
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    border-radius: 4px;
+}
+.product-item:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border-color: #d10024;
+}
+/* Tên sản phẩm */
+.product-item p {
+    font-size: 14px; 
+    font-weight: bold;
+    color: #333;
+
+    
+    height: 40px;          
+    overflow: hidden;     
+    
+    margin: 0 0 10px 0;    /* Chỉ dùng margin-bottom cơ bản */
+    line-height: 1.4;      /* Tăng khoảng cách dòng chút cho dễ đọc */
+    
+}
+.product-item > div:nth-of-type(1) {
+    margin-bottom: 10px; /* Khoảng cách dưới phần giá */
+}
+.price-new { 
+    color: #d10024; 
+    font-weight: bold;
+     font-size: 15px; 
+}
+
+.price-old { 
+    color: #999; 
+    text-decoration: line-through; 
+    font-size: 12px; 
+    margin-left: 5px;
+}
+.stars { 
+    color: #ffb400;
+    font-size: 12px; 
+    margin: 8px 0; 
+}
+
+.product-actions { 
+    display: flex; 
+    justify-content: center; 
+    gap: 20px; 
+    color: #888;
+    font-size: 15px;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+    
+    /* QUAN TRỌNG: Đẩy phần này xuống đáy khung */
+    margin-top: auto; 
+}
+
+.label-new {
+
+    background: #d10024;
+    color: #fff;
+    font-size: 10px;
+    padding: 2px 8px; 
+    font-weight: bold;
+     border-radius: 2px;
+}
+  /* 5. SLIDER & CARD - Gợi ý cho bạn (Bản tối giản) */
+    .recommendation-section {
+        margin-top: 20px;
+    }
+    
+    .recommendation-header h2 {
+        font-size: 18px;
+        color: #333;
+        border-left: 4px solid #d10024;
+        padding-left: 10px;
+        margin-bottom: 10px;
+    }
+
+    /* Container dùng cuộn ngang thuần túy */
+    .product-slider {
+        display: flex;
+        gap: 15px;
+        padding-bottom: 15px; /* Tạo khoảng trống cho thanh cuộn mặc định */
+        overflow-x: auto;
+
+    }
+
+    .product-card {
+        background: #FFF;
+        min-width: 250px; 
+        padding: 15px;
+        text-align: center;
+        border: 1px solid #E4E7ED;
+    }
+    
+    /* Bỏ hover bay lên và đổ bóng */
+    .slider-dots {
+    text-align: center;
+    padding: 10px;
+   }
+        
+    .dot {
+    height: 10px;
+    width: 10px;
+    background-color: #bbb;
+    border-radius: 50%;
+    margin: 0 5px;
+    }
+
+    .dot.active {
+    background-color: #333; /* Chấm đen active */
+    }
+    
+    /* Chỉnh lại cho các ảnh sản phẩm */
+
+.product-card img {
+    width: 100%;
+    height: 250px;        /* chỉnh số này tùy bạn (200–300px đẹp) */
+    object-fit: cover;    /* QUAN TRỌNG: ảnh không bị méo */
+    
+    display: block;
+    margin-bottom: 15px;
+    border-radius: 2px;
+    border: 1px solid #eee;
+}
+    .product-name {
+        font-size: 14px;
+        margin: 10px 0;
+        color: #333;
+    }
+
+    .product-price {
+        color: #D10024;
+        font-size: 18px;
+        font-weight: 700;
+        margin: 10px 0;
+    }
+    
+    .add-to-cart-btn {
+        background: #D10024;
+        color: #FFF;
+        border: none;
+        padding: 12px 20px;
+        text-transform: uppercase;
+        font-size: 12px;
+        font-weight: 700;
+        width: 100%;
+        /* Bỏ cursor pointer và transition */
+    }
+    .voucher-container {
+        display: flex;
+        flex-wrap: nowrap; /* Ngăn xuống dòng */
+        gap: 15px; /* Khoảng cách giữa các voucher */
+        padding: 20px 0;   /* Bỏ padding trái phải để nó sát mép hàng trên */
+        width: 100%;       /* Phóng ra hết cỡ */
+        background: #fff;
+    }
+
+    .voucher-card {
+        flex: 1;           /* Ép mỗi ô tự động giãn ra để chiếm đều không gian trống */
+/* QUAN TRỌNG: Ngăn các ô bị co lại (flex-shrink: 0) */        
+        border: 1px solid #ee4d2d;
+        border-radius: 4px;
+        display: flex;
+        flex-direction: column;
+        background: #fff;
+    }
+
+     .voucher-content {
+        padding: 20px;
+        text-align: center;
+        font-weight: 500;
+    }
+
+   .btn-use {
+        background-color: #ee4d2d;
+        color: white;
+        border: none;
+        padding: 10px;
+        font-weight: bold;
+        width: 100%; /* Đảm bảo nút luôn đầy ô */
+    }
+     /* Newsletter - Dùng mã màu trực tiếp, không transition/outline none */
+    .newsletter-section {
+        background: #ffffff;
+        padding: 80px 20px;
+        text-align: center;
+        border-top: 1px solid #eeeeee;
+        border-bottom: 3px solid #D10024;
+    }
+    
+    .newsletter-section h3 {
+        font-size: 26px;
+        margin-bottom: 10px;
+    }
+
+    .newsletter-section p {
+        color: #777;
+        margin-bottom: 30px;
+    }
+
+    .newsletter-form input {
+        padding: 15px 20px;
+        width: 350px;
+        border: 1px solid #E4E7ED;
+        border-radius: 30px 0 0 30px; /* Bo tròn kiểu hiện đại */
+    }
+
+    .newsletter-form button {
+        background: #D10024;
+        color: #ffffff;
+        border: none;
+        padding: 15px 30px;
+        font-weight: bold;
+     border-radius: 0 30px 30px 0;   
+    }
+    .social-icons {
+         margin-top: 30px; 
+    }
+    .social-icons a {
+        padding: 10px;
+        border: 1px solid #E4E7ED;
+        color: #333333;
+        text-decoration: none;
+        margin: 5px;
+        border-radius: 50%;
+
+    }
+.social-icons a:hover {
+    background: #D10024;
+    color: white;
+}
+    /* Footer - Dùng bảng màu trực tiếp, không dùng Grid phức tạp hay After */
+  .main-footer {
+        background-color: #15161D;
+        color: #B9BABC;
+        padding: 40px 20px;
+        font-family: Arial, sans-serif;
+    }
+
+    .footer-container {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    /* 1. Phần giới thiệu nằm ngang */
+    .footer-about {
+        margin-bottom: 20px;
+    }
+
+    .footer-about h4 {
+        color: #fff;
+        margin-bottom: 10px;
+    }
+
+    .contact-info span {
+        margin-right: 20px;
+        color: #D10024; /* Màu đỏ điểm nhấn */
+        font-size: 14px;
+    }
+
+    hr {
+        border: 0;
+        border-top: 1px solid #2A2C35;
+        margin: 20px 0;
+    }
+
+    /* 2. ÉP CÁC CỤM LINK NẰM NGANG */
+    .footer-links-row {
+        display: flex;
+        flex-direction: column; /* Các nhóm vẫn nằm dưới nhau */
+        gap: 15px;
+    }
+
+    .link-group {
+        display: flex; /* Đưa các link bên trong nằm ngang */
+        align-items: center;
+        flex-wrap: wrap; /* Tự xuống hàng nếu màn hình quá nhỏ */
+        gap: 15px;
+    }
+
+    .group-title {
+        color: #fff;
+        font-weight: bold;
+        min-width: 100px;
+        border-left: 3px solid #D10024;
+        padding-left: 10px;
+        font-size: 14px;
+    }
+
+    .link-group a {
+        color: #B9BABC;
+        text-decoration: none;
+        font-size: 14px;
+    }
+
+    .link-group a:hover {
+        color: #D10024;
+    }
+
+    /* Nếu bạn muốn các nhóm DANH MỤC, THÔNG TIN nằm ngang hàng nhau luôn: */
+    @media (min-width: 1024px) {
+        .footer-links-row {
+            flex-direction: row; /* Chuyển tất cả thành 1 hàng ngang duy nhất */
+            justify-content: space-between;
+        }
+        
+        .link-group {
+            flex-direction: column; /* Trong mỗi nhóm thì link lại xếp dọc cho dễ nhìn */
+            align-items: flex-start;
+        }
+    }
+    .img-box {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    margin-bottom: 15px; /* thêm dòng này để giống ảnh đầu */
+    border-radius: 2px;
+    border: 1px solid #eee;
+}
+.container-body > div, 
+.recommendation-section, 
+.voucher-container, 
+.newsletter-section {
+    margin-bottom: 50px; /* Tạo khoảng cách 50px giữa các phần lớn */
+}
+</style>
+     <link href="https://fonts.googleapis.com/css2?family=Arial&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <!-- TOP BAR -->
+
+  <div class="top-bar">
+        <div class="left">
+            <div class="item"><i class="fa-solid fa-phone"></i> 0338271324</div>
+            <div class="item"><i class="fa-solid fa-envelope"></i> 2024060532@dntu.edu.vn</div>
+            <div class="item"><i class="fa-solid fa-location-dot"></i> TP. Biên Hòa</div>
+        </div>
+        <div class="right">
+            <div class="item">💰 VND</div>
+        <a href="dang-nhap.html" class="item" style="text-decoration: none; color: inherit;">
+              <i class="fa fa-user"></i> Tài khoản
+       </a>        
+</div>
+    </div>
+    
+        <!-- HEADER -->
+
+<header class="header-main">
+    <div class="header-container">
+        <a href="#" class="logo">BOO<span>.</span></a>
+        <div class="search-box-container">
+            <div class="search-box">
+                <input list="browsers" placeholder="Tìm kiếm sản phẩm tại BOO...">
+                <datalist id="browsers">
+                    <option value="Áo nữ"><option value="Áo nam"><option value="Váy">
+                    <option value="Quần jean"><option value="Giày">
+                </datalist>
+                <button class="search-btn">Tìm kiếm</button>
+            </div>
+        </div>
+        <div class="header-icons">
+            <a href="#" class="icon-item"><i class="fa-regular fa-heart"></i><span>Yêu thích</span></a>
+            <a href="#" class="icon-item"><i class="fa-solid fa-cart-shopping"></i><span>Giỏ hàng</span></a>
+        </div>
+    </div>
+</header>
+
+    <!-- NAVIGATION -->
+
+<nav id="navigation">
+    <ul class="main-nav">
+        <li class="active"><a href="#">Home</a></li>
+        <li><a href="#">Đồ Nữ</a></li>
+        <li><a href="#">Đồ Nam</a></li>
+        <li><a href="#">Đồ Đôi</a></li>
+        <li><a href="#">Danh mục</a></li>
+    </ul>
+</nav>
+
+<div class="container-body">
+    <!-- THÔNG TIN SHOP -->
+    <div class="shop-container">
+        <div class="shop-box">
+                        <img src="img/anhaosimi.jpg" class="shop-logo" alt="Logo">
+            <div class="shop-info">
+                <h4>BOO OFFICIAL STORE ✔️</h4>
+                <p>● Đang hoạt động</p>
+            </div>
+            <button class="follow-btn">+ THEO DÕI</button>
+        </div>
+    
+        <div class="shop-stats">
+                <div class="stat-item"><b>56,6k</b> Đánh giá</div>
+                <div class="stat-item"><b>275</b> Sản phẩm</div>
+                <div class="stat-item"><b>327,6k</b> Người theo dõi</div>
+                <div class="stat-item"><b>4.9/5</b> Tỉ lệ phản hồi</div>
+            </div>
+        </div>
+
+    <!-- BỘ SƯU TẬP SẢN PHẨM -->
+    <div class="collection-section">
+        <div class="collection-header">
+            <h2 style="color: #333; border-left: 5px solid #d10024; padding-left: 15px;">BỘ SƯU TẬP</h2>
+        </div>
+
+       <!-- MỤC NỮ -->
+<details open>
+    <summary>
+        <div>
+            <b style="color: #d10024; font-size: 16px;">THỜI TRANG NỮ ⭐ 5+</b><br>
+            <small style="color: #666;">Trendy & Elegant</small>
+        </div>
+        <span style="color: #d10024;"><i class="fa-solid fa-plus"></i></span>
+    </summary>
+
+    <div class="product-container">
+
+        <a href="#" class="product-item">
+            <span class="label-new">MỚI</span>
+            <img src="img/anhaosimi.jpg">
+            <p>Áo sơ mi nữ dài tay kẻ sọc kèm cà vạt</p>
+            <div>
+                <span class="price-new">139.000đ</span>
+                <span class="price-old">250.000đ</span>
+            </div>
+            <div class="stars">★★★★★</div>
+             <div class="product-actions">
+               <i class="far fa-heart"></i>
+               <i class="fas fa-arrows-rotate"></i>
+               <i class="far fa-eye"></i>
+            </div>
+        </a>
+
+        <a href="#" class="product-item">
+            <span class="label-new">MỚI</span>
+            <img src="img/vay01.jpg">
+            <p>Váy nữ công sở tone đen</p>
+            <div>
+                <span class="price-new">210.000đ</span>
+                <span class="price-old">300.000đ</span>
+            </div>
+            <div class="stars">★★★★★</div>
+             <div class="product-actions">
+               <i class="far fa-heart"></i>
+               <i class="fas fa-arrows-rotate"></i>
+               <i class="far fa-eye"></i>
+            </div>
+        </a>
+
+        <a href="#" class="product-item">
+            <img src="img/vay02 (2).jpg">
+            <p>Chân váy dài công sở</p>
+            <div>
+                <span class="price-new">155.000đ</span>
+            </div>
+            <div class="stars">★★★★☆</div>
+             <div class="product-actions">
+               <i class="far fa-heart"></i>
+               <i class="fas fa-arrows-rotate"></i>
+               <i class="far fa-eye"></i>
+            </div>
+        </a>
+
+        <a href="#" class="product-item">
+            <img src="img/dam01.jpg">
+            <p>Đầm dự tiệc ren</p>
+            <div>
+                <span class="price-new">320.000đ</span>
+                <span class="price-old">419.000đ</span>
+            </div>
+            <div class="stars">★★★★★</div>
+             <div class="product-actions">
+               <i class="far fa-heart"></i>
+               <i class="fas fa-arrows-rotate"></i>
+               <i class="far fa-eye"></i>
+            </div>
+        </a>
+
+        <a href="#" class="product-item">
+            <img src="img/set_do_nu.jpg">
+            <p>Set 3 món nữ</p>
+            <div>
+                <span class="price-new">179.000đ</span>
+                <span class="price-old">300.000đ</span>
+            </div>
+            <div class="stars">★★★★★</div>
+             <div class="product-actions">
+               <i class="far fa-heart"></i>
+               <i class="fas fa-arrows-rotate"></i>
+               <i class="far fa-eye"></i>
+            </div>
+        </a>
+
+        <a href="#" class="product-item">
+            <img src="img/ao_crop.jpg">
+            <p>Áo croptop nữ</p>
+            <div>
+                <span class="price-new">79.000đ</span>
+                <span class="price-old">138.000đ</span>
+            </div>
+            <div class="stars">★★★★☆</div>
+             <div class="product-actions">
+               <i class="far fa-heart"></i>
+               <i class="fas fa-arrows-rotate"></i>
+               <i class="far fa-eye"></i>
+            </div>
+        </a>
+         
+    </div>
+</details>
+
+<!-- MỤC NAM -->
+<details>
+    <summary>
+        <div>
+            <b style="color: #d10024;">THỜI TRANG NAM ⭐ 5+</b><br>
+            <small style="color: #666;">Strong & Stylish</small>
+        </div>
+    </summary>
+
+    <div class="product-container">
+
+        <a href="#" class="product-item">
+            <span class="label-new">MỚI</span>
+            <img src="img/ao_somi.jpg">
+            <p>Áo sơ mi nam</p>
+            <div><span class="price-new">108.000đ</span></div>
+            <div class="stars">★★★★★</div>
+            <div class="product-actions">
+               <i class="far fa-heart"></i>
+               <i class="fas fa-arrows-rotate"></i>
+               <i class="far fa-eye"></i>
+            </div>
+        </a>
+
+        <a href="#" class="product-item">
+            <img src="img/ao_polo.jpg">
+            <p>Áo polo nam</p>
+            <div><span class="price-new">159.000đ</span></div>
+            <div class="stars">★★★★☆</div>
+             <div class="product-actions">
+               <i class="far fa-heart"></i>
+               <i class="fas fa-arrows-rotate"></i>
+               <i class="far fa-eye"></i>
+            </div>
+        </a>
+
+        <a href="#" class="product-item">
+            <img src="img/ao_khoac.jpg">
+            <p>Áo khoác bomber</p>
+            <div><span class="price-new">138.000đ</span></div>
+            <div class="stars">★★★★☆</div>
+             <div class="product-actions">
+               <i class="far fa-heart"></i>
+               <i class="fas fa-arrows-rotate"></i>
+               <i class="far fa-eye"></i>
+            </div>
+        </a>
+
+        <a href="#" class="product-item">
+            <img src="img/quan_jean.jpg">
+            <p>Quần jean nam</p>
+            <div>
+                <span class="price-new">192.000đ</span>
+                <span class="price-old">299.000đ</span>
+            </div>
+            <div class="stars">★★★★☆</div>
+             <div class="product-actions">
+               <i class="far fa-heart"></i>
+               <i class="fas fa-arrows-rotate"></i>
+               <i class="far fa-eye"></i>
+            </div>
+        </a>
+
+        <a href="#" class="product-item">
+            <img src="img/quan_kaki.jpg">
+            <p>Quần kaki nam</p>
+            <div>
+                <span class="price-new">159.000đ</span>
+                <span class="price-old">209.000đ</span>
+            </div>
+            <div class="stars">★★★★☆</div>
+             <div class="product-actions">
+               <i class="far fa-heart"></i>
+               <i class="fas fa-arrows-rotate"></i>
+               <i class="far fa-eye"></i>
+            </div>
+        </a>
+
+        <a href="#" class="product-item">
+            <img src="img/set_do_nam.jpg">
+            <p>Set đồ nam</p>
+            <div>
+                <span class="price-new">159.000đ</span>
+                <span class="price-old">298.000đ</span>
+            </div>
+            <div class="stars">★★★★☆</div>
+             <div class="product-actions">
+               <i class="far fa-heart"></i>
+               <i class="fas fa-arrows-rotate"></i>
+               <i class="far fa-eye"></i>
+            </div>
+        </a>
+
+    </div>
+</details>
+
+<!-- MỤC ĐỒ ĐÔI -->
+<details>
+    <summary>
+        <div>
+            <b style="color: #d10024;">ĐỒ ĐÔI COUPLE ⭐ 5+</b><br>
+            <small style="color: #666;">Sweet Love</small>
+        </div>
+    </summary>
+
+    <div class="product-container">
+
+       <a href="#" class="product-item">
+    
+    <div class="img-box">
+        <img src="img/do_doi01.jpg">
+    </div>
+
+    <p>Set đồ couple sơ mi + váy</p>
+
+    <div>
+        <span class="price-new">219.000đ</span>
+        <span class="price-old">325.000đ</span>
+    </div>
+
+    <div class="product-actions">
+       <i class="far fa-heart"></i>
+       <i class="fas fa-arrows-rotate"></i>
+       <i class="far fa-eye"></i>
+    </div>
+
+</a>
+
+    <a href="#" class="product-item">
+        <div class="img-box">
+            <img src="img/doi_muahe.jpg">
+        </div>
+            <p>Đồ đôi đi biển nam nữ</p>
+            <div>
+                <span class="price-new">309.000đ</span>
+                <span class="price-old">600.000đ</span>
+            </div>
+             <div class="product-actions">
+               <i class="far fa-heart"></i>
+               <i class="fas fa-arrows-rotate"></i>
+               <i class="far fa-eye"></i>
+            </div>
+        </a>
+
+        <a href="#" class="product-item">
+          <div class="img-box">
+            <img src="img/anh_doi.jpg">
+         </div>
+            <p>Áo thun đôi</p>
+            <div>
+                <span class="price-new">58.000đ</span>
+                <span class="price-old">138.000đ</span>
+            </div>
+             <div class="product-actions">
+               <i class="far fa-heart"></i>
+               <i class="fas fa-arrows-rotate"></i>
+               <i class="far fa-eye"></i>
+            </div>
+        </a>
+
+        <a href="#" class="product-item">
+
+            <div class="img-box">
+            <img src="img/doi_ngu.jpg">
+            </div>
+            <p>Pijama đôi</p>
+            <div><span class="price-new">420.000đ</span></div>
+             <div class="product-actions">
+               <i class="far fa-heart"></i>
+               <i class="fas fa-arrows-rotate"></i>
+               <i class="far fa-eye"></i>
+            </div>
+        </a>
+
+        <a href="#" class="product-item">
+
+            <div class="img-box">
+            <img src="img/doi_hoodi.jpg">
+            </div>
+            <p>Hoodie đôi</p>
+            <div>
+                <span class="price-new">169.000đ</span>
+                <span class="price-old">238.000đ</span>
+            </div>
+             <div class="product-actions">
+               <i class="far fa-heart"></i>
+               <i class="fas fa-arrows-rotate"></i>
+               <i class="far fa-eye"></i>
+            </div>
+        </a>
+
+        <a href="#" class="product-item">
+            <div class="img-box">
+            <img src="img/set_soc.jpg">
+            </div>
+            <p>Set couple sọc</p>
+            <div>
+                <span class="price-new">323.000đ</span>
+                <span class="price-old">330.000đ</span>
+            </div>
+             <div class="product-actions">
+               <i class="far fa-heart"></i>
+               <i class="fas fa-arrows-rotate"></i>
+               <i class="far fa-eye"></i>
+            </div>
+        </a>
+
+    </div>
+</details>
+<!-- Phần HTML giữ nguyên cấu trúc nhưng sạch sẽ hơn -->
+<div class="recommendation-section">
+    <div class="recommendation-header">
+        <h2>GỢI Ý CHO BẠN</h2>
+    </div>
+
+    <div class="product-slider">
+        <div class="product-card">
+            <div class="img-box">
+          <img src="img/doi_ngu.jpg">
+           </div>
+            <div class="product-name">Bộ Ngủ Pijama Đũi Hàn Cao Cấp dài tay nam nữ - BĐ0</div>
+            <div class="product-price">420.000 VND</div>
+            <button class="add-to-cart-btn">Mua Ngay</button>
+        </div>
+
+        <div class="product-card">
+            <div class="img-box">
+        <img src="img/do_doi01.jpg">
+             </div>
+            <div class="product-name">Set Đồ Cặp Đôi Nam Nữ Couple Áo Sơ Mi Nam + Set Váy Nữ Sweetievn</div>
+            <div class="product-price">219.000 VND</div>
+            <button class="add-to-cart-btn">Mua Ngay</button>
+        </div>
+
+        <div class="product-card">
+             <img src="img/set_do_nam.jpg" alt="Set đồ nam">
+            <div class="product-name">Đồ Bộ Nam GODMOTHER Set Đũi Nam</div>
+            <div class="product-price">195.000 VND</div>
+            <button class="add-to-cart-btn">Mua Ngay</button>
+        </div>
+
+        <div class="product-card">
+           <img src="img/anhaosimi.jpg"  alt="Sơ mi nữ"> 
+            <div class="product-name">Áo Sơ Mi Nữ Dài Tay Kẻ Sọc Kèm Cà Vạt Cổ Bẻ Chất Liệu Thô Kẻ</div>
+            <div class="product-price">139.000 VND</div>
+            <button class="add-to-cart-btn">Mua Ngay</button>
+        </div>
+
+         <div class="product-card">
+            <img src="img/vay02 (2).jpg" alt="Váy"> 
+            <div class="product-name">Chân váy dài công sở qua gối</div>
+            <div class="product-price">155.000 VND</div>
+            <button class="add-to-cart-btn">Mua Ngay</button>
+        </div>
+
+         <div class="product-card">
+              <img src="img/ao_khoac.jpg" alt="Áo khoác"> 
+            <div class="product-name">Áo Khoác Bomber Dù Hai Lớp Chống Nước</div>
+            <div class="product-price">138.098 VND</div>
+            <button class="add-to-cart-btn">Mua Ngay</button>
+        </div>
+    </div>
+</div>
+<div class="slider-dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+</div>
+<div class="voucher-container">
+    <!-- Voucher 1 -->
+    <div class="voucher-card">
+        <div class="voucher-content">Giảm 10k đơn 99k</div>
+        <button class="btn-use">Dùng ngay</button>
+    </div>
+
+    <!-- Voucher 2 -->
+    <div class="voucher-card">
+        <div class="voucher-content">Giảm 12% tối đa 70k</div>
+        <button class="btn-use">Dùng ngay</button>
+    </div>
+
+    <!-- Voucher 3 -->
+    <div class="voucher-card">
+        <div class="voucher-content">Freeship đơn 0đ</div>
+        <button class="btn-use">Dùng ngay</button>
+    </div>
+</div>
+<section class="newsletter-section">
+    <div class="newsletter-container">
+        <h3>Theo dõi <span style="color: #D10024;">BẢN TIN</span></h3>
+        <p>Nhận ngay thông tin ưu đãi mới nhất từ cửa hàng</p>
+        <form class="newsletter-form">
+            <input type="email" placeholder="Email của bạn...">
+            <button type="submit">ĐĂNG KÝ</button>
+        </form>
+       <div class="social-icons">
+    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+</div>
+    </div>
+</section>
+
+<footer class="main-footer">
+    <div class="footer-container">
+        <!-- Cột giới thiệu -->
+        <div class="footer-about">
+            <h4>VỀ CHÚNG TÔI</h4>
+            <p>Định nghĩa phong cách riêng của bạn với những thiết kế thời trang độc bản.</p>
+            <div class="contact-info">
+                <span>📍 Phường Trảng Dài, Biên Hòa</span>
+                <span>📞 0338271324</span>
+            </div>
+        </div>
+
+        <hr> <!-- Đường kẻ ngang phân cách -->
+
+        <!-- Các mục danh mục xếp ngang -->
+        <div class="footer-links-row">
+            <div class="link-group">
+                <span class="group-title">DANH MỤC:</span>
+                <a href="#">BST Mùa Hè</a>
+                <a href="#">Thời Trang Nam</a>
+                <a href="#">Thời Trang Nữ</a>
+            </div>
+
+            <div class="link-group">
+                <span class="group-title">THÔNG TIN:</span>
+                <a href="#">Chính Sách Đổi Trả</a>
+                <a href="#">Hướng Dẫn Chọn Size</a>
+                <a href="#">Hệ Thống Cửa Hàng</a>
+            </div>
+
+            <div class="link-group">
+                <span class="group-title">DỊCH VỤ:</span>
+                <a href="#">Kiểm Tra Đơn Hàng</a>
+                <a href="#">Thẻ Thành Viên</a>
+                <a href="#">Trợ Giúp Online</a>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
